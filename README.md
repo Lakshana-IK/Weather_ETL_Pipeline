@@ -202,8 +202,8 @@ data/etl_logs.log
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Pravink1005/weather-etl-pipeline-dashboard.git
-cd weather-etl-pipeline-dashboard
+git clone https://github.com/Lakshana-IK/Weather_ETL_Pipeline.git
+cd Weather_ETL_Pipeline
 ```
 
 ### 2️⃣ Install Dependencies
@@ -321,8 +321,8 @@ Follow this order to take the project from a local demo to a dependable analytic
 
 ## 👨‍💻 Author
 
-**Pravin Kumar A**
-GitHub: https://github.com/Pravink1005
+**Lakshana I.K.**
+GitHub: https://github.com/Lakshana-IK
 
 ---
 
